@@ -169,6 +169,9 @@ define(['N/ui/serverWidget', 'N/log', 'N/search'], function (serverWidget, log, 
                 vatWithholdingRows += summaryRow(entry[0], fmt(entry[1]), false);
             });
 
+            log.debug("vatWithholdingRows", vatWithholdingRows)
+            log.debug("vatWithholdingMap", vatWithholdingMap)
+
             // ── Build other WHT rows (after SUBTOTAL) ────────────────────────
             var otherWithholdingRows = '';
             Object.entries(otherWithholdingMap).forEach(function (entry) {
