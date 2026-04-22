@@ -174,7 +174,7 @@ define(['N/ui/serverWidget', 'N/log', 'N/search'], function (serverWidget, log, 
             Object.entries(otherWithholdingMap).forEach(function (entry) {
                 otherWithholdingRows += summaryRow(entry[0], fmt(entry[1]), false);
             });
-
+            log.debug("otherWithholdingRows", otherWithholdingRows)
             // ── Assemble final HTML ──────────────────────────────────────────
             var html = `
                 <div id="ns-bill-summary" style="
